@@ -1,12 +1,9 @@
 #include<iostream>
 using namespace std;
-int TotalWays(int n){
-    if(n==2 || n==1){
-        return n;
-    }
-    return TotalWays(n-1) + (n-1) * TotalWays(n-2) ;   // single  + paired
-
+int FriendPairing(int n){
+    if(n==0||n==1)return 1;
+    return FriendPairing(n-1) + (n-1)*FriendPairing(n-2);
 }
 int main(){
-    cout << TotalWays(4) ;
+    cout << FriendPairing(5);
 }
