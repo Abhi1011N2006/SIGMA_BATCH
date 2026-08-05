@@ -1,0 +1,15 @@
+#include<iostream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+int main(){
+    string num = "35427";
+    string ans = "" ;
+    for(int i = num.size()-1 ; i >= 0 ; i--){
+        if((num[i]-'0')%2==1){
+           cout <<  num.substr(0,i+1);
+           break ;
+        }
+    }
+   
+}

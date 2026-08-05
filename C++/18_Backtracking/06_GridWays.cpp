@@ -24,3 +24,5 @@ int main(){
     string ans = "" ;
     cout  << Ways(grid,0,0,n,m,ans) ;
 }
+
+
